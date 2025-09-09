@@ -1,0 +1,16 @@
+# Core framework
+streamlit
+
+# YAML support
+pyyaml
+
+# Data handling
+pandas
+numpy
+
+# Visualization
+matplotlib
+plotly
+
+# API / HTTP requests
+requests
